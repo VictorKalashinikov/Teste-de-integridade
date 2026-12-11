@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Não me toque</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <h1 id="titulo">Não toque nela</h1>
+    <img src="zero2.jpg" alt="Não toque na garota!" id="imagem">
+
+    <script>
+        var imagem = window.document.querySelector('img#imagem')
+        imagem.addEventListener('click', clicar)
+
+        function clicar() {
+            var titulo = window.document.querySelector('h1#titulo')
+            titulo.innerText = 'ASSESIADOR(A)!!!!!'
+            titulo.style.color = 'red'
+        }
+    </script>
+</body>
+</html>
